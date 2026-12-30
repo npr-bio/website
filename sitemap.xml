@@ -1,2 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://npr.bio/</loc></url><url><loc>https://npr.bio/impressum.html</loc></url><url><loc>https://npr.bio/datenschutz.html</loc></url><url><loc>https://npr.bio/en/</loc></url><url><loc>https://npr.bio/en/impressum.html</loc></url><url><loc>https://npr.bio/en/datenschutz.html</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://npr.bio/</loc></url>
+<url><loc>https://npr.bio/en/</loc></url>
+<url><loc>https://npr.bio/leistungen.html</loc></url>
+<url><loc>https://npr.bio/en/services.html</loc></url>
+<url><loc>https://npr.bio/produkte.html</loc></url>
+<url><loc>https://npr.bio/en/products.html</loc></url>
+<url><loc>https://npr.bio/pflanzen.html</loc></url>
+<url><loc>https://npr.bio/en/plants.html</loc></url>
+<url><loc>https://npr.bio/forschung.html</loc></url>
+<url><loc>https://npr.bio/en/research.html</loc></url>
+<url><loc>https://npr.bio/ablauf.html</loc></url>
+<url><loc>https://npr.bio/en/process.html</loc></url>
+<url><loc>https://npr.bio/sicherheit.html</loc></url>
+<url><loc>https://npr.bio/en/safety.html</loc></url>
+<url><loc>https://npr.bio/journal.html</loc></url>
+<url><loc>https://npr.bio/en/journal.html</loc></url>
+<url><loc>https://npr.bio/warum-oel-make-up-loest.html</loc></url>
+<url><loc>https://npr.bio/en/why-oil-lifts-make-up.html</loc></url>
+<url><loc>https://npr.bio/duftallergene.html</loc></url>
+<url><loc>https://npr.bio/en/fragrance-allergens.html</loc></url>
+<url><loc>https://npr.bio/warum-kamillenoel-blau-ist.html</loc></url>
+<url><loc>https://npr.bio/en/why-chamomile-oil-is-blue.html</loc></url>
+<url><loc>https://npr.bio/was-naturkosmetik-bedeutet.html</loc></url>
+<url><loc>https://npr.bio/en/what-natural-cosmetics-means.html</loc></url>
+<url><loc>https://npr.bio/wenn-oel-altert.html</loc></url>
+<url><loc>https://npr.bio/en/when-oil-ages.html</loc></url>
+<url><loc>https://npr.bio/zehn-fragen-vor-der-rezeptur.html</loc></url>
+<url><loc>https://npr.bio/en/ten-questions-before-the-formula.html</loc></url>
+<url><loc>https://npr.bio/wem-gehoert-die-rezeptur.html</loc></url>
+<url><loc>https://npr.bio/en/who-owns-the-formula.html</loc></url>
+<url><loc>https://npr.bio/fragen.html</loc></url>
+<url><loc>https://npr.bio/en/questions.html</loc></url>
+<url><loc>https://npr.bio/ueber-uns.html</loc></url>
+<url><loc>https://npr.bio/en/about.html</loc></url>
+<url><loc>https://npr.bio/kontakt.html</loc></url>
+<url><loc>https://npr.bio/en/contact.html</loc></url>
+</urlset>
