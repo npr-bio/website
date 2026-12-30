@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://npr.bio/sitemap.xml
