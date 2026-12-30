@@ -238,7 +238,7 @@ details.q{border-top:1px solid #b9b5a4}details.q:last-child{border-bottom:1px so
 footer div{display:flex;flex-direction:column;align-items:flex-start}
 footer div a{padding:5px 0;text-decoration:none}footer div a:hover{text-decoration:underline}
 
-@media(max-width:1080px){
+@media(max-width:1200px){
 header nav{display:none}
 .menu{display:block;position:relative}
 .menu summary{cursor:pointer;list-style:none;padding:4px 0;min-width:44px;text-align:right}
@@ -268,3 +268,8 @@ tbody th,tbody td{display:block;width:auto!important;border:0;padding:0 0 10px}
 tbody th{font-size:21px}td[data-l]::before{content:attr(data-l);display:block;font-weight:500}
 .fig svg text{font-size:40px}
 }
+
+.tools{display:flex;align-items:flex-start;gap:24px}header nav{margin-left:auto}.tools{margin-left:8px}.tools .lang{padding:4px 0;text-decoration:none;min-width:28px;text-align:center}
+@media(min-width:1201px){.tools .lang{padding:0;border-left:1px solid currentColor;padding-left:22px}}
+@media(max-width:1200px){header .name{padding:4px 0}}
+.strip.moving{scroll-snap-type:none}

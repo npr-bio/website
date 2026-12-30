@@ -11,14 +11,14 @@
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="schibsted.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "NPR Natural Products Research GmbH", "url": "https://npr.bio/", "email": "info@npr.bio", "address": {"@type": "PostalAddress", "streetAddress": "Am Eichenhain 32", "postalCode": "13465", "addressLocality": "Berlin", "addressCountry": "DE"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "NPR Natural Products Research GmbH", "url": "https://npr.bio/", "email": "info@npr.bio"}</script>
 </head>
 <body class="home">
 
 <main>
 <div class="open"><section class="hero scene">
 <img class="fill" src="img/kamille.jpg" alt="Eine frische Kamillenblüte auf hellem Stein">
-<header><a class="name" href="index.html">NPR Natural Products Research</a><nav aria-label="Hauptmenü"><a href="leistungen.html">Leistungen</a><a href="produkte.html">Produkte</a><a href="pflanzen.html">Pflanzen</a><a href="forschung.html">Forschung</a><a href="journal.html">Journal</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a><a href="en/index.html" lang="en" hreflang="en">English</a></nav><details class="menu"><summary><span class="o">Menü</span><span class="c">Schließen</span></summary><div><a href="leistungen.html">Leistungen</a><a href="produkte.html">Produkte</a><a href="pflanzen.html">Pflanzen</a><a href="forschung.html">Forschung</a><a href="journal.html">Journal</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a><a href="en/index.html" lang="en" hreflang="en">English</a></div></details></header>
+<header><a class="name" href="index.html">NPR Natural Products Research</a><nav aria-label="Hauptmenü"><a href="leistungen.html">Leistungen</a><a href="produkte.html">Produkte</a><a href="pflanzen.html">Pflanzen</a><a href="forschung.html">Forschung</a><a href="journal.html">Journal</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></nav><div class="tools"><a class="lang" href="en/index.html" lang="en" hreflang="en" aria-label="English">EN</a><details class="menu"><summary><span class="o">Menü</span><span class="c">Schließen</span></summary><div><a href="index.html" aria-current="page">Home</a><a href="leistungen.html">Leistungen</a><a href="produkte.html">Produkte</a><a href="pflanzen.html">Pflanzen</a><a href="forschung.html">Forschung</a><a href="journal.html">Journal</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></div></details></div></header>
 <h1>Aromakosmetik<br>für Haut und Seele.</h1>
 </section>
 
@@ -88,6 +88,14 @@ addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{p
 var b=[].slice.call(document.querySelectorAll('.names button')),f=document.querySelectorAll('.facts p'),i=document.querySelectorAll('.plants .pic img');
 b.forEach(function(x,n){x.addEventListener('click',function(){b.forEach(function(y,k){y.setAttribute('aria-pressed',k===n);f[k].classList.toggle('on',k===n);i[k].classList.toggle('on',k===n)})})});
 })();
-</script>
+</script><script>(function(){var s=document.querySelector('.strip');if(!s||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+var first=[].slice.call(s.children);first.forEach(function(a){var c=a.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;s.appendChild(c)});
+var copy=s.children[first.length],seen=false,hover=false,stop=false,pos=0,last=0,id=0;s.classList.add('moving');
+function step(t){id=0;if(stop||!seen){last=0;return}if(!hover){var w=copy.offsetLeft-first[0].offsetLeft;if(last){pos+=Math.min(t-last,64)*.035;if(pos>=w)pos-=w;s.scrollLeft=pos}else pos=s.scrollLeft;last=t}else last=0;id=requestAnimationFrame(step)}
+function run(){if(!id&&seen&&!stop)id=requestAnimationFrame(step)}
+function halt(){stop=true}
+['pointerdown','touchstart','wheel','focusin','keydown'].forEach(function(e){s.addEventListener(e,function(ev){if(e==='wheel'&&Math.abs(ev.deltaX)<=Math.abs(ev.deltaY))return;halt()},{passive:true})});
+s.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hover=true});s.addEventListener('pointerleave',function(){hover=false});
+new IntersectionObserver(function(e){seen=e[0].isIntersecting;run()},{threshold:.2}).observe(s)})()</script>
 </body>
 </html>
